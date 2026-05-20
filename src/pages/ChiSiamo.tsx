@@ -14,6 +14,7 @@ const team = [
   {
     initials: "RC",
     photo: rosarioPhoto,
+    objectPosition: "center 20%",
     name: "Rosario Carnovale",
     role: "Brand Strategist",
     bio: "Rosario viene dal mondo delle vendite enterprise, dieci anni in Oracle, startup, imprenditoria. Sa cosa significa stare dall'altra parte del tavolo, capire un cliente prima ancora che sappia cosa vuole. Oggi usa quella stessa capacità per costruire piattaforme di marca che non siano solo belle, ma strategicamente solide.",
@@ -62,6 +63,7 @@ const ChiSiamo = () => {
                         alt={m.name}
                         loading="lazy"
                         className="w-full h-full object-cover"
+                        style={m.objectPosition ? { objectPosition: m.objectPosition } : undefined}
                       />
                     ) : (
                       <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center font-display font-bold text-4xl md:text-5xl tracking-tightest">
