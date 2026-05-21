@@ -1,8 +1,7 @@
 import { Helmet } from "react-helmet-async";
 
 export const SITE_URL = "https://studiomiller.it";
-export const DEFAULT_OG_IMAGE =
-  "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/6ce6c0b6-f994-4fe6-b106-61868caef7b7";
+export const DEFAULT_OG_IMAGE = "https://studiomiller.it/og-image.png";
 
 type SEOProps = {
   title: string;
