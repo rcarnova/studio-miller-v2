@@ -17,7 +17,7 @@ export function Footer() {
         </div>
         <div className="md:col-span-2 md:col-start-7 text-sm space-y-3">
           <p className="eyebrow mb-4">Studio</p>
-          <p className="text-muted-foreground">P.IVA 02845710029</p>
+          <p className="text-muted-foreground">P.IVA 02662900022</p>
         </div>
         <div className="md:col-span-2 text-sm space-y-3">
           <p className="eyebrow mb-4">Naviga</p>
