@@ -20,7 +20,7 @@ const RisoNuovo = () => {
   return (
     <>
       <SEO
-        title="Il Riso Nuovo - Venuto dalla luna · Studio Miller"
+        title="Il Riso Nuovo di Moondino: packaging e brand identity | Studio Miller"
         description="Packaging e brand identity per Il Riso Nuovo di Moondino. Sistema visivo completo su tre formati: barattolo, busta stand-up, box."
         image={risoPackagingFlat}
         type="article"

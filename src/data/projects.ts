@@ -2,29 +2,29 @@ import cascinaOmbraImg from "@/assets/cascinaombra/hero-logo.jpg";
 import coLogoOrange from "@/assets/cascinaombra/logo-orange.jpg";
 import coLogoBlack from "@/assets/cascinaombra/logo-black.jpg";
 import coLogoGrey from "@/assets/cascinaombra/logo-grey.jpg";
-import coColori from "@/assets/cascinaombra/colori.jpg";
+import coColori from "@/assets/cascinaombra/colori.webp";
 import coTshirt from "@/assets/cascinaombra/tshirt.jpg";
 import coEmbroidery from "@/assets/cascinaombra/embroidery.jpg";
 import coTote from "@/assets/cascinaombra/tote.jpg";
-import samsungSeroCover from "@/assets/samsung-sero-cover.png";
+import samsungSeroCover from "@/assets/samsung-sero-cover.webp";
 import samsungTehSero from "@/assets/samsung/tehsero-samsung.webp";
 import fibrillaSimbolo from "@/assets/fibrilla/simbolo.jpg";
-import fibrillaHero from "@/assets/fibrilla/hero-campaign.jpg";
-import fibrillaSignificato from "@/assets/fibrilla/significato.jpg";
-import fibrillaCoordinata from "@/assets/fibrilla/coordinata.jpg";
-import fibrillaTshirt from "@/assets/fibrilla/tshirt.jpg";
-import fibrillaTote from "@/assets/fibrilla/tote.jpg";
-import fibrillaMobile from "@/assets/fibrilla/mobile.jpg";
+import fibrillaHero from "@/assets/fibrilla/hero-campaign.webp";
+import fibrillaSignificato from "@/assets/fibrilla/significato.webp";
+import fibrillaCoordinata from "@/assets/fibrilla/coordinata.webp";
+import fibrillaTshirt from "@/assets/fibrilla/tshirt.webp";
+import fibrillaTote from "@/assets/fibrilla/tote.webp";
+import fibrillaMobile from "@/assets/fibrilla/mobile.webp";
 import fibrillaColori from "@/assets/fibrilla/colori.jpg";
-import vcLogo from "@/assets/villacingoli/logo.jpg";
+import vcLogo from "@/assets/villacingoli/logo.webp";
 import vcSimbolo from "@/assets/villacingoli/simbolo.jpg";
 import vcPalette from "@/assets/villacingoli/palette.jpg";
-import vcCoordinata from "@/assets/villacingoli/coordinata.jpg";
+import vcCoordinata from "@/assets/villacingoli/coordinata.webp";
 import vcTshirt from "@/assets/villacingoli/tshirt.jpg";
-import vcManifestoBus from "@/assets/villacingoli/manifesto-bus.jpg";
-import vcBillboard from "@/assets/villacingoli/billboard.jpg";
-import vcParkPoster from "@/assets/villacingoli/park-poster.jpg";
-import pisaniHero from "@/assets/pisani/hero.jpg";
+import vcManifestoBus from "@/assets/villacingoli/manifesto-bus.webp";
+import vcBillboard from "@/assets/villacingoli/billboard.webp";
+import vcParkPoster from "@/assets/villacingoli/park-poster.webp";
+import pisaniHero from "@/assets/pisani/hero.webp";
 import pisaniPalette from "@/assets/pisani/palette.jpg";
 import pisaniCashmere from "@/assets/pisani/cashmere.jpg";
 import pisaniHangtag from "@/assets/pisani/hangtag.jpg";
@@ -32,21 +32,21 @@ import pisaniLandscape from "@/assets/pisani/landscape.jpg";
 import pisaniPortrait from "@/assets/pisani/portrait.jpg";
 import pisaniWebDevices from "@/assets/pisani/web-devices.jpg";
 import pisaniMobile from "@/assets/pisani/mobile-landing.jpg";
-import dvHero from "@/assets/dolciaria/hero-bisciola.png";
+import dvHero from "@/assets/dolciaria/hero-bisciola.webp";
 import dvLogoOld from "@/assets/dolciaria/logo-old.jpg";
 import dvLogoNew from "@/assets/dolciaria/logo-new.jpg";
 import dvPalette from "@/assets/dolciaria/palette.jpg";
-import dvCow from "@/assets/dolciaria/cow.jpg";
-import dvHands from "@/assets/dolciaria/hands-flour.jpg";
+import dvCow from "@/assets/dolciaria/cow.webp";
+import dvHands from "@/assets/dolciaria/hands-flour.webp";
 import dvEggs from "@/assets/dolciaria/eggs-cloth.jpg";
 import dvIngredients from "@/assets/dolciaria/ingredients.jpg";
 import dvChildren from "@/assets/dolciaria/children.jpg";
 import dvPersonality from "@/assets/dolciaria/personality.jpg";
 import eudaimonLogo from "@/assets/eudaimon-logo.png";
 import s4nHero from "@/assets/speak4nature/hero-forest.jpg";
-import s4nWebsite from "@/assets/speak4nature/website-home.jpg";
-import s4nPoster from "@/assets/speak4nature/poster-workshop.jpg";
-import s4nRollup from "@/assets/speak4nature/rollup-event.jpg";
+import s4nWebsite from "@/assets/speak4nature/website-home.webp";
+import s4nPoster from "@/assets/speak4nature/poster-workshop.webp";
+import s4nRollup from "@/assets/speak4nature/rollup-event.webp";
 import s4nCard from "@/assets/speak4nature/business-card.jpg";
 import s4nLogo from "@/assets/speak4nature/logo-positive.jpg";
 import s4nSymbol from "@/assets/speak4nature/symbol.jpg";
@@ -106,6 +106,8 @@ export type Project = {
   objectPosition?: string;
   containerBg?: string;
   gallery?: { src: string; caption?: string; aspect?: "wide" | "tall" | "square"; fit?: "cover" | "contain"; objectPosition?: string }[];
+  seoTitle?: string;
+  seoDescription?: string;
   relatedLink?: { before?: string; anchor: string; after?: string; href: string };
   detail?: {
     challenge: string;
@@ -118,6 +120,8 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "sambonet-tailor-made",
+    seoTitle: "Sambonet Tailor Made: content strategy e video",
+    seoDescription: "Content strategy e campagna video per il lancio di Sambonet Tailor Made, posate personalizzabili. Progetto premiato agli Interactive Key Awards.",
     client: "Sambonet - Gruppo Arcturus",
     title: "Dai ritmo alla tua tavola",
     tag: "Content Strategy · Brand Storytelling",
@@ -144,6 +148,8 @@ export const projects: Project[] = [
   },
   {
     slug: "randstad-employer-branding",
+    seoTitle: "Randstad: video di employer branding",
+    seoDescription: "Video di employer branding per Randstad Italia: workshop sui valori e interviste vere ai dipendenti, senza script. Le persone raccontano l'azienda.",
     client: "Randstad",
     title: "Le persone raccontano l'azienda",
     tag: "Employer Branding · Video",
@@ -170,6 +176,8 @@ export const projects: Project[] = [
   },
   {
     slug: "caritas-cascina-ombra",
+    seoTitle: "Cascina Ombra, Caritas di Bra: naming e identità",
+    seoDescription: "Naming, logo e visual identity per Cascina Ombra, l'orto sociale della Caritas di Bra. Un'identità nata da workshop con la comunità.",
     client: "Caritas di Bra",
     title: "Cascina Ombra: un nome, una casa, una comunità",
     tag: "Naming · Brand Identity",
@@ -202,6 +210,8 @@ export const projects: Project[] = [
   },
   {
     slug: "samsung-galaxy-zflip-sero",
+    seoTitle: "Samsung Galaxy Z Flip e The Sero: video",
+    seoDescription: "Video per Samsung Galaxy Z Flip e The Sero, firmato da giovani professionisti della Civica Scuola di Cinema Luchino Visconti con Studio Miller.",
     client: "Samsung × Civica Scuola di Cinema Luchino Visconti",
     title: "Cambio di prospettiva",
     tag: "Video · Brand Collaboration",
@@ -224,6 +234,8 @@ export const projects: Project[] = [
   },
   {
     slug: "caritas-fibrilla",
+    seoTitle: "Fibrilla, Caritas Vercelli: naming e identità",
+    seoDescription: "Naming e visual identity per Fibrilla, cooperativa sociale Caritas a Vercelli che valorizza il lavoro artigianale. Radici, connessione e slancio.",
     client: "Caritas - Cooperativa Sociale Fibrilla",
     title: "Fibrilla: radici sottili, energia che mette le ali",
     tag: "Naming · Brand Identity",
@@ -253,6 +265,8 @@ export const projects: Project[] = [
   },
   {
     slug: "villa-cingoli-rebranding",
+    seoTitle: "Villa Cingoli Vercelli: rebranding Centro Famiglie",
+    seoDescription: "Rebranding di Villa Cingoli, Centro per le Famiglie del Comune di Vercelli: un'identità fatta di cura, condivisione e simboli della città.",
     client: "Villa Cingoli - Comune di Vercelli",
     title: "Famiglia si diventa.",
     tag: "Rebranding · Visual Identity",
@@ -284,6 +298,8 @@ export const projects: Project[] = [
   },
   {
     slug: "pisani-italian-dream",
+    seoTitle: "Maglificio Pisani italianDream: brand building",
+    seoDescription: "Brand building per italianDream, la prima collezione donna di Maglificio Pisani: piattaforma di marca, sistema visivo e landing di lancio.",
     client: "Maglificio Pisani",
     title: "italianDream: il vero lusso è realizzare se stessi",
     tag: "Brand Building · Visual Identity",
@@ -316,6 +332,8 @@ export const projects: Project[] = [
   },
   {
     slug: "dolciaria-valtellinese-rebranding",
+    seoTitle: "Dolciaria Valtellinese: rebranding e strategia",
+    seoDescription: "Rebranding di Dolciaria Valtellinese, storica azienda della Bisciola: nuova piattaforma di marca e di comunicazione, in collaborazione con Valtnet.",
     client: "Dolciaria Valtellinese",
     title: "Il nostro ingrediente segreto si chiama semplicità",
     tag: "Brand Strategy · Rebranding",
@@ -349,6 +367,8 @@ export const projects: Project[] = [
   },
   {
     slug: "eudaimon-felicita-lavoro",
+    seoTitle: "Eudaimon: video sulla felicità al lavoro",
+    seoDescription: "Video istituzionale per Eudaimon, primo welfare provider italiano, sulla felicità al lavoro. Pensato per HR e CEO, distribuito su LinkedIn e YouTube.",
     client: "Eudaimon",
     title: "La felicità è una cosa seria.",
     tag: "Video Istituzionale · Brand Storytelling",
@@ -373,6 +393,8 @@ export const projects: Project[] = [
   },
   {
     slug: "upo-speak4nature",
+    seoTitle: "Speak4Nature, UPO: visual identity e sito web",
+    seoDescription: "Visual identity, UX del sito e strategia social per Speak4Nature, progetto Marie Skłodowska-Curie dell'Università del Piemonte Orientale.",
     client: "UPO - Università del Piemonte Orientale",
     title: "Speak4Nature: dare voce alla natura non umana",
     tag: "Visual Identity · UX · Web Design",
@@ -403,6 +425,8 @@ export const projects: Project[] = [
   },
   {
     slug: "qd-exhaust-brand-strategy",
+    seoTitle: "QD Exhaust: brand strategy e content strategy",
+    seoDescription: "Brand strategy per QD Exhaust, scarichi artigianali per moto di alta gamma: un percorso di Brand Vision con tutto il team, dall'officina alle vendite.",
     client: "QD Exhaust - Arcas Industrie",
     title: "Ride the sound.",
     tag: "Brand Strategy · Content Strategy",
@@ -432,6 +456,8 @@ export const projects: Project[] = [
   },
   {
     slug: "moondino-brand-identity",
+    seoTitle: "Moondino: naming e brand identity",
+    seoDescription: "Naming, brand identity e strategia per Moondino, la startup del robot da risaia che sostituisce i fitofarmaci. Due brand: il robot e il suo riso.",
     client: "Moondino",
     title: "Houston, abbiamo un risotto.",
     tag: "Naming · Brand Identity · Brand Strategy",
@@ -473,6 +499,8 @@ export const projects: Project[] = [
   },
   {
     slug: "imeas-brand-strategy",
+    seoTitle: "IMEAS per ENEA: brand strategy e UX del portale",
+    seoDescription: "Brand strategy e UX del portale IMEAS per ENEA, nel consorzio europeo Interreg Alpine Space sulla transizione energetica a basse emissioni.",
     client: "ENEA",
     title: "IMEAS - Connettere territori per un futuro a basse emissioni",
     tag: "Brand Strategy · UX Design · Web Platform",
@@ -501,6 +529,8 @@ export const projects: Project[] = [
   },
   {
     slug: "studio-simonetti-branding",
+    seoTitle: "Studio Simonetti: rebranding noleggio auto",
+    seoDescription: "Rebranding completo per Studio Simonetti, broker di noleggio auto a lungo termine a Vercelli: naming, visual identity, contenuti e sito web.",
     client: "Studio Simonetti",
     title: "Studio Simonetti - Soluzioni per la Mobilità",
     tag: "Branding · Visual Identity · Content Strategy · Web Design",
@@ -528,6 +558,8 @@ export const projects: Project[] = [
   },
   {
     slug: "paderno-made-to-shine",
+    seoTitle: "Paderno Made to Shine: video a Villa Necchi",
+    seoDescription: "Campagna Made to Shine per Paderno Industrie: un video di prodotto girato a Villa Necchi a Milano per la collezione Bar dedicata alla mixology.",
     client: "Paderno Industrie",
     title: "Made to Shine - Quando la professionalità diventa emozione",
     tag: "Campaign Strategy · Content Production · Video",
@@ -554,6 +586,8 @@ export const projects: Project[] = [
   },
   {
     slug: "paderno-symphony-of-cooking",
+    seoTitle: "Paderno Symphony of Cooking: video con chef stellato",
+    seoDescription: "Campagna Symphony of Cooking per Paderno Industrie: un video cinematografico con lo chef stellato Alfredo Russo e i suoi strumenti professionali.",
     client: "Paderno Industrie",
     title: "Symphony of Cooking - Quando la cucina diventa musica",
     tag: "Campaign Strategy · Content Production · Video",
@@ -584,6 +618,8 @@ export const projects: Project[] = [
   },
   {
     slug: "interser-brand-strategy",
+    seoTitle: "Inter Ser: brand strategy e campagna Like No Other",
+    seoDescription: "Brand strategy per Inter Ser, ricambi per l'industria ceramica: claim Like No Other, campagna con il CEO, corporate identity e fiera Tecnargilla.",
     client: "Inter Ser",
     title: "Inter Ser - Like No Other",
     tag: "Brand Strategy · ADV · Corporate Identity · Web Design · Event Marketing",

@@ -43,12 +43,19 @@ const LavoroDettaglio = () => {
   const prev = projects[(idx - 1 + projects.length) % projects.length];
   const next = projects[(idx + 1) % projects.length];
 
-  const seoDescription = `Caso studio: ${p.description.slice(0, 120)}${p.description.length > 120 ? "…" : ""} Cliente: ${p.client}. Scopri il progetto su Studio Miller.`;
+  const fallbackDescription = (() => {
+    const base = `${p.client}: ${p.description}`;
+    if (base.length <= 155) return base;
+    const cut = base.slice(0, 152);
+    return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+  })();
+  const seoDescription = p.seoDescription ?? fallbackDescription;
+  const seoTitle = `${p.seoTitle ?? `${p.client}: ${p.title}`} | Studio Miller`;
 
   return (
     <>
       <SEO
-        title={`${p.title} - Studio Miller`}
+        title={seoTitle}
         description={seoDescription}
         image={p.image}
         type="article"

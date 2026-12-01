@@ -51,8 +51,8 @@ const Index = () => {
   return (
     <>
       <SEO
-        title="Studio Miller - Branding, Comunicazione e Content Strategy"
-        description="Studio Miller è uno studio di branding e content strategy con sede a Vercelli. Aiutiamo PMI e organizzazioni a costruire identità di marca chiare, distintive e capaci di generare valore."
+        title="Studio Miller | Branding e brand strategy a Vercelli"
+        description="Studio Miller è uno studio di branding a Vercelli. Costruiamo identità di marca chiare e distintive per PMI e organizzazioni, partendo dalle persone."
         path="/"
       />
       <Helmet>

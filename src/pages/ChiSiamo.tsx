@@ -1,6 +1,6 @@
 import { useReveal } from "@/hooks/useReveal";
-import massimoPhoto from "@/assets/team/massimo-benedetti.png";
-import rosarioPhoto from "@/assets/team/rosario-carnovale.png";
+import massimoPhoto from "@/assets/team/massimo-benedetti.webp";
+import rosarioPhoto from "@/assets/team/rosario-carnovale.webp";
 import { SEO } from "@/components/SEO";
 
 const team = [
