@@ -15,7 +15,7 @@ const sections: { h: string; p: (string | JSX.Element)[] }[] = [
     p: [
       "Dati di navigazione. Come ogni sito, i sistemi che fanno funzionare studiomiller.it registrano alcuni dati tecnici durante la visita: indirizzo IP, tipo di browser e dispositivo, pagine visitate, data e ora della richiesta. Servono a far funzionare il sito e a garantirne la sicurezza.",
       "Dati statistici. Usiamo Google Analytics 4 per capire, in forma aggregata, come viene usato il sito: quali pagine vengono lette, da dove arrivano le visite, quanto tempo si resta. Non usiamo questi dati per identificarti né per pubblicità.",
-      "Dati che ci fornisci tu. Se ci scrivi via email o tramite il modulo della pagina Contatti, trattiamo il tuo nome, il tuo indirizzo email e quello che decidi di raccontarci nel messaggio.",
+      "Dati che ci fornisci tu. Se ci scrivi via email, trattiamo il tuo nome, il tuo indirizzo email e quello che decidi di raccontarci nel messaggio.",
       "Contenuti di terze parti. Alcuni casi studio contengono video incorporati da YouTube e il sito usa caratteri tipografici caricati da Google Fonts. Quando questi contenuti vengono caricati, il tuo browser si collega ai server di Google, che può raccogliere dati come l'indirizzo IP secondo la propria informativa.",
     ],
   },
@@ -46,7 +46,7 @@ const sections: { h: string; p: (string | JSX.Element)[] }[] = [
     h: "Cookie",
     p: [
       "Cookie tecnici: necessari al funzionamento del sito, non richiedono consenso.",
-      "Cookie statistici di Google Analytics (_ga e _ga_*): installati solo con il tuo consenso.",
+      "Cookie statistici di Google Analytics (_ga e _ga_*): installati solo se clicchi Accetta nel banner. Se rifiuti o chiudi il banner, Google Analytics non viene caricato. La scelta viene ricordata per circa sei mesi e puoi cambiarla quando vuoi dal link Preferenze cookie in fondo a ogni pagina.",
       "Cookie di terze parti di YouTube: possono essere installati quando riproduci un video incorporato.",
       "Puoi in ogni caso cancellare o bloccare i cookie dalle impostazioni del tuo browser.",
     ],

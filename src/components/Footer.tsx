@@ -1,5 +1,6 @@
 import { Logo } from "./Logo";
 import { Link } from "react-router-dom";
+import { openCookiePreferences } from "@/lib/consent";
 
 export function Footer() {
   return (
@@ -34,7 +35,11 @@ export function Footer() {
         <div className="container-editorial py-5 flex flex-col md:flex-row justify-between gap-2 text-xs text-muted-foreground">
           <p>
             © {new Date().getFullYear()} Studio Miller. Tutti i diritti riservati.{" "}
-            <Link to="/privacy" className="link-underline hover:text-primary transition-colors duration-500">Privacy e cookie</Link>
+            <Link to="/privacy" className="link-underline hover:text-primary transition-colors duration-500">Privacy e cookie</Link>{" "}
+            ·{" "}
+            <button type="button" onClick={openCookiePreferences} className="link-underline hover:text-primary transition-colors duration-500">
+              Preferenze cookie
+            </button>
           </p>
           <p>L'identità è la strategia.</p>
         </div>
