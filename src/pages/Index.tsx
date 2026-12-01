@@ -34,6 +34,7 @@ const schemaOrg = {
     email: "studio@studiomiller.it",
     contactType: "customer service",
   },
+  sameAs: ["https://www.linkedin.com/company/studio-miller/"],
   parentOrganization: {
     "@type": "Organization",
     name: "Venturo",

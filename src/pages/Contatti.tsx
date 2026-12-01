@@ -48,7 +48,7 @@ const Contatti = () => {
           </div>
           <div>
             <p className="eyebrow mb-3">Social</p>
-            <a href="#" className="link-underline text-lg">LinkedIn →</a>
+            <a href="https://www.linkedin.com/company/studio-miller/" target="_blank" rel="noopener" className="link-underline text-lg">LinkedIn →</a>
           </div>
         </aside>
       </section>
