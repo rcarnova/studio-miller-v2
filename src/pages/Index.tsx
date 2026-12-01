@@ -34,6 +34,15 @@ const schemaOrg = {
     email: "studio@studiomiller.it",
     contactType: "customer service",
   },
+  parentOrganization: {
+    "@type": "Organization",
+    name: "Venturo",
+    url: "https://venturoconsulting.it/",
+  },
+  founder: [
+    { "@type": "Person", name: "Rosario Carnovale", jobTitle: "Brand Strategist" },
+    { "@type": "Person", name: "Massimo Benedetti", jobTitle: "Storytelling Specialist" },
+  ],
 };
 
 const Index = () => {
@@ -77,9 +86,9 @@ const Index = () => {
           <p className="text-sm text-foreground/60">
             Studio Miller è il braccio creativo di Venturo.{" "}
             <a
-              href="https://www.venturoconsulting.it"
+              href="https://venturoconsulting.it/"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="link-underline text-foreground"
             >
               Scopri Venturo →

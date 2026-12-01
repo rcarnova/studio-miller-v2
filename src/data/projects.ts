@@ -106,6 +106,7 @@ export type Project = {
   objectPosition?: string;
   containerBg?: string;
   gallery?: { src: string; caption?: string; aspect?: "wide" | "tall" | "square"; fit?: "cover" | "contain"; objectPosition?: string }[];
+  relatedLink?: { before?: string; anchor: string; after?: string; href: string };
   detail?: {
     challenge: string;
     approach: string;
@@ -151,6 +152,12 @@ export const projects: Project[] = [
     description:
       "Video di Employer Branding per Randstad Italia: un racconto della vita interna all'azienda affidato direttamente alla voce di chi la vive ogni giorno. Workshop per definire i valori, coinvolgimento della community interna, interviste e produzione video.",
     result: "Un racconto autentico dell'identità Randstad Italia",
+    relatedLink: {
+      before: "L'",
+      anchor: "employer branding",
+      after: " è anche un lavoro sulla cultura organizzativa. Lo approfondiamo con Venturo.",
+      href: "https://venturoconsulting.it/employer-branding",
+    },
     videoId: "pWJ270rIuDQ",
     detail: {
       challenge:

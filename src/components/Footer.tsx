@@ -18,6 +18,9 @@ export function Footer() {
         <div className="md:col-span-2 md:col-start-7 text-sm space-y-3">
           <p className="eyebrow mb-4">Studio</p>
           <p className="text-muted-foreground">P.IVA 02662900022</p>
+          <a href="https://venturoconsulting.it/" target="_blank" rel="noopener" className="block link-underline hover:text-primary transition-colors duration-500">
+            Parte di Venturo
+          </a>
         </div>
         <div className="md:col-span-2 text-sm space-y-3">
           <p className="eyebrow mb-4">Naviga</p>

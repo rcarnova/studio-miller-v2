@@ -95,6 +95,23 @@ const Servizi = () => {
           ))}
         </div>
 
+        <div className="mt-20 reveal grid md:grid-cols-12 gap-6 md:gap-12 items-start">
+          <div className="md:col-span-5 md:col-start-3">
+            <h2 className="font-display font-bold text-3xl md:text-4xl tracking-tightest leading-tight">
+              Quando il nodo è dentro l'azienda
+            </h2>
+          </div>
+          <div className="md:col-span-5">
+            <p className="text-lg text-foreground/75 leading-relaxed">
+              A volte il brand non funziona perché le persone non ci si riconoscono. Su questi
+              temi lavoriamo con Venturo:{" "}
+              <a href="https://venturoconsulting.it/employer-branding" target="_blank" rel="noopener" className="link-underline text-foreground">employer branding</a>,{" "}
+              <a href="https://venturoconsulting.it/comunicazione-interna" target="_blank" rel="noopener" className="link-underline text-foreground">comunicazione interna</a>,{" "}
+              <a href="https://venturoconsulting.it/analisi-evp" target="_blank" rel="noopener" className="link-underline text-foreground">analisi della EVP</a>.
+            </p>
+          </div>
+        </div>
+
         <div className="mt-20 reveal">
           <Link
             to="/contatti"

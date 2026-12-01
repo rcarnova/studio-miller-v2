@@ -46,6 +46,19 @@ const ChiSiamo = () => {
             più difficile da copiare. Ma per averla, devi sapere chi sei davvero.
           </p>
           <p>Noi partiamo da lì.</p>
+          <p className="text-lg md:text-xl font-sans tracking-normal text-foreground/70 leading-relaxed">
+            Studio Miller nasce dentro Venturo, la boutique di{" "}
+            <a
+              href="https://venturoconsulting.it/"
+              target="_blank"
+              rel="noopener"
+              className="link-underline text-foreground"
+            >
+              consulenza su cultura organizzativa ed engagement delle persone
+            </a>{" "}
+            che Rosario e Massimo guidano insieme. Venturo lavora sull'identità dall'interno,
+            Studio Miller le dà forma e voce.
+          </p>
         </div>
       </section>
 

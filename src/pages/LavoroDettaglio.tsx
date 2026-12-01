@@ -146,6 +146,15 @@ const LavoroDettaglio = () => {
               {p.result && (
                 <p className="mt-6 inline-block text-primary font-medium">→ {p.result}</p>
               )}
+              {p.relatedLink && (
+                <p className="mt-6 text-lg leading-relaxed text-foreground/70">
+                  {p.relatedLink.before}
+                  <a href={p.relatedLink.href} target="_blank" rel="noopener" className="link-underline text-foreground">
+                    {p.relatedLink.anchor}
+                  </a>
+                  {p.relatedLink.after}
+                </p>
+              )}
             </div>
           </div>
         </article>
@@ -155,6 +164,15 @@ const LavoroDettaglio = () => {
         <section className="container-editorial pb-24">
           <p className="text-lg max-w-3xl leading-relaxed text-foreground/80">{p.description}</p>
           {p.result && <p className="mt-6 text-primary font-medium">→ {p.result}</p>}
+          {p.relatedLink && (
+                <p className="mt-6 text-lg leading-relaxed text-foreground/70">
+                  {p.relatedLink.before}
+                  <a href={p.relatedLink.href} target="_blank" rel="noopener" className="link-underline text-foreground">
+                    {p.relatedLink.anchor}
+                  </a>
+                  {p.relatedLink.after}
+                </p>
+              )}
         </section>
       )}
 
