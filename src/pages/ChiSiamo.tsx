@@ -26,7 +26,7 @@ const ChiSiamo = () => {
   return (
     <>
       <SEO
-        title="Chi siamo - Studio Miller"
+        title="Chi siamo | Studio Miller"
         description="Studio Miller è una boutique di branding con sede a Vercelli. Massimo Benedetti e Rosario Carnovale: due professionisti che partono sempre dalle persone."
         path="/chi-siamo"
       />
