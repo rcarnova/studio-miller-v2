@@ -12,6 +12,7 @@ import ChiSiamo from "./pages/ChiSiamo.tsx";
 import Servizi from "./pages/Servizi.tsx";
 import Contatti from "./pages/Contatti.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import Privacy from "./pages/Privacy.tsx";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
             <Route path="/chi-siamo" element={<ChiSiamo />} />
             <Route path="/servizi" element={<Servizi />} />
             <Route path="/contatti" element={<Contatti />} />
+            <Route path="/privacy" element={<Privacy />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

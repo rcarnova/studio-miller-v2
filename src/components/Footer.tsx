@@ -32,7 +32,10 @@ export function Footer() {
       </div>
       <div className="border-t border-border">
         <div className="container-editorial py-5 flex flex-col md:flex-row justify-between gap-2 text-xs text-muted-foreground">
-          <p>© {new Date().getFullYear()} Studio Miller. Tutti i diritti riservati.</p>
+          <p>
+            © {new Date().getFullYear()} Studio Miller. Tutti i diritti riservati.{" "}
+            <Link to="/privacy" className="link-underline hover:text-primary transition-colors duration-500">Privacy e cookie</Link>
+          </p>
           <p>L'identità è la strategia.</p>
         </div>
       </div>
